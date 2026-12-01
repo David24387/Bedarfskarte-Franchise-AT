@@ -1,8 +1,8 @@
 {
   "regions": 2114,
   "year": 2024,
-  "demandRegions": 942,
-  "top20DemandCount": 189,
+  "demandRegions": 947,
+  "top20DemandCount": 190,
   "top20Cutoff": 64,
   "top20Codes": [
     "10201",
@@ -157,6 +157,7 @@
     "61626",
     "61631",
     "62040",
+    "62139",
     "62140",
     "62214",
     "62226",
